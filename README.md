@@ -18,6 +18,8 @@ Steps run against OpenAI, the Claude and Codex CLIs, DeepSeek,
 OpenAI-compatible endpoints, local model servers, or a local shell. Recipes are
 files, so they diff, review and version like the rest of your code.
 
+Created and maintained by [Rashid Azarang](https://rashidazarang.com/ai-engineer/mexico).
+
 ## Install
 
 ```sh
